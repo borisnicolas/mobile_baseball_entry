@@ -1,0 +1,14 @@
+{
+    "name": "music-player-pwa",
+    "version": "1.0.0",
+    "description": "Application PWA pour jouer de la musique",
+    "main": "index.html",
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch",
+        "serve": "python3 -m http.server 8000"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    }
+}

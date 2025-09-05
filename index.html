@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player PWA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="theme-color" content="#2196F3">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 Music Player</h1>
+        </header>
+        
+        <div class="upload-section">
+            <input type="file" id="fileInput" multiple accept="audio/*" style="display: none;">
+            <button id="addMusicBtn" class="btn-primary">Ajouter de la musique</button>
+        </div>
+
+        <div class="playlist" id="playlist">
+            <h3>Playlist</h3>
+            <div id="musicList" class="music-list"></div>
+        </div>
+
+        <div class="player" id="player">
+            <div class="current-song">
+                <div id="currentTitle">Aucune musique sélectionnée</div>
+            </div>
+            
+            <audio id="audioPlayer" controls style="width: 100%;"></audio>
+            
+            <div class="controls">
+                <button id="prevBtn">⏮️</button>
+                <button id="playPauseBtn">▶️</button>
+                <button id="nextBtn">⏭️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
